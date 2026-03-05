@@ -1,0 +1,202 @@
+/* my portfolio css file */
+/*i actually took ai helps for using colors */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #e8f0fe;
+    font-family: Arial, sans-serif;
+    
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+
+/* ---- header ---- */
+
+header {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 40px;
+    
+    width: 100%;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    color: white;
+}
+
+.tagline {
+    color: #aaa;
+    font-size: 1rem;
+    
+}
+
+
+/* navbar */
+
+.navbar {
+    background-color: #16213e;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.navbar a:hover {
+    color: #4fc3f7;
+    
+}
+
+
+/* sections */
+
+.section {
+    background-color: white;
+    margin: 20px 0;
+    padding: 30px;
+    border-radius: 8px;
+    
+    box-shadow: 2px 2px 8px #ccc;
+}
+
+/* home section */
+
+#home p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+#home ol {
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+#home ol li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+
+/* about */
+
+.about-section {
+    
+}
+
+.about-section p {
+    line-height: 1.8;
+    color: #444;
+    font-size: 1rem;
+}
+
+
+
+
+
+/* contact form */
+
+.contact-form {
+    max-width: 550px;
+    
+}
+
+.form-group {
+    margin-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    
+}
+
+.submit-btn {
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    
+}
+
+.submit-btn:hover {
+    background-color: #27ae60;
+}
+
+
+/* footer */
+
+footer {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.social-links a {
+    color: #4fc3f7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+.footer-note {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+

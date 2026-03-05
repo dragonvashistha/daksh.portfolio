@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- i took little help of ai in this code -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Daksh vashistha</h1>
+        <p class="tagline">Web Developer | gamer | Code Enthusiast</p>
+    </header>
+
+    <!-- navigato n bar -->
+    <nav class="navbar">
+        <a href="home">Home</a>
+        <a href="about">About</a>
+        <a href="projects">Projects</a>
+        <a href="contact">Contact</a>
+    </nav>
+
+    <!-- Home Section  i took ai advice from ai in  section like about me and paragraph sections -->
+    <section id="home" class="section">
+        <h2>My Hobby: wild life Photography</h2>
+        <p>I love photography! It started when i got my first camera in high school and since then i havent stopped. There's something magical about capturing a moment that will never happen again. Whether its landscapes or portraits, photography teaches me to see the world differently and appreciate small details i would have missed otherwise.</p>
+
+        <p><strong>Benefits of wild life Photography:</strong></p>
+        <ol>
+            <li>It improves your observation skills and makes you more mindful of your surroundings</li>
+            <li>Photography is a great creative outlet that helps reduce stress and anxiety</li>
+            <li>You get to preserve memories and share your unique perspective with others</li>
+        </ol>
+    </section>
+
+    <!-- 1.4 About Section assigment 1 -->
+    <section id="about" class="section about-section">
+        <h2>About Me</h2>
+        <p>Hey there! My name is daksh and im a 19 year old computer science student from Chicago. I've been learning web development for about a year now and i absolutely love it. I started with just HTML and CSS then moved to javascript and now im trying to learn React too. When im not coding, you can find me outdoors with my camera or hanging out with my dog Max. I made this portfolio to show off some of my projects and hopefully land my first job in tech someday!</p>
+    </section>
+
+    <!-- main seection -->
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>Weather App</h3>
+                <p>A simple weather application that shows current weather conditions for any city. Built using HTML, CSS and JavaScript with the OpenWeather API. It was my first time using an API so it took me a while to figure out!</p>
+                <div class="project-links">
+                    <a href="" class="btn">View Project</a>
+                    <a href="" class="btn btn-outline">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Todo List App</h3>
+                <p>A todo list where you can add, delete and mark tasks as complete. Uses localStorage so your tasks dont disappear when you refresh. This was my first project using localStorage and i learned alot about JavaScript.</p>
+                <div class="project-links">
+                    <a href="" class="btn">View Project</a>
+                    <a href="" class="btn btn-outline">GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Photography Blog</h3>
+                <p>A personal blog where i post my best photos along with stories behind them. Made with HTML and CSS only, no javascript yet. Im planning to add a comment section once i learn backend development.</p>
+                <div class="project-links">
+                    <a href="" class="btn">View Project</a>
+                    <a href="" class="btn btn-outline">GitHub</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>Want to get in touch? Fill out the form below and ill get back to you as soon as possible!</p>
+
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name here">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with love by daksh vashistha</p>
+        <div class="social-links">
+            <a href="linkedin daksh vashistha" target="_blank">LinkedIn</a>
+            <a href="github daksh vashistha" target="_blank">GitHub</a>
+            <a href="twitter daksh vashistha" target="_blank">Twitter</a>
+        </div>
+        
+    </footer>
+
+</body>
+</html>
